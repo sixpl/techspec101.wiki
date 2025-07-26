@@ -7,3 +7,5 @@ Welcome to the techspec101 wiki!
 ### This is heading 3
 
 Hi, I am _learning_ **Markdown**.
+
+## Let's see if this is heading 2.
